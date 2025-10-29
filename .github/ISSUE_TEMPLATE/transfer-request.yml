@@ -1,0 +1,59 @@
+name: 移管申請
+description: AviUtl2.jp のサブドメインまたは AviUtl2 GitHub Organization の利用を申請します
+title: "[申請] "
+labels:
+  - 申請
+assignees: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        READMEの「申請方法」を確認し、必要事項を入力してください。
+  - type: input
+    id: project_name
+    attributes:
+      label: プロジェクト名
+      description: 申請対象となるプロジェクトの正式名称を記載してください。
+      placeholder: 例：AviUtl2 Modern Docs
+    validations:
+      required: true
+  - type: input
+    id: repo_url
+    attributes:
+      label: 現在のリポジトリURL
+      description: GitHub上のリポジトリURLを記載してください。
+      placeholder: https://github.com/sevenc-nanashi/aviutl2_modern_docs
+    validations:
+      required: true
+  - type: dropdown
+    id: request_type
+    attributes:
+      label: 希望内容
+      description: 申請したい内容を選択してください。
+      options:
+        - サブドメインの利用申請
+        - GitHub Organizationへの移管申請
+        - 両方を申請
+    validations:
+      required: true
+  - type: input
+    id: subdomain
+    attributes:
+      label: 希望するサブドメイン名
+      description: サブドメインを申請する場合のみ入力してください（例：docs）。
+      placeholder: docs
+    validations:
+      required: false
+  - type: textarea
+    id: project_description
+    attributes:
+      label: プロジェクトの説明
+      description: プロジェクトの概要、目的、AviUtl2との関連性などを記載してください。
+      placeholder: 例：AviUtl2の公式ドキュメントのWeb版です。
+    validations:
+      required: true
+  - type: textarea
+    id: additional_context
+    attributes:
+      label: 補足情報
+      description: その他必要な情報や特記事項があれば記載してください。
